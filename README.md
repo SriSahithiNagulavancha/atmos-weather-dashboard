@@ -1,16 +1,105 @@
-# React + Vite
+<p align="center">
+  <img src="./screenshots/banner.png" alt="Atmos Banner"/>
+</p>
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+# 🌌 Atmos Weather Dashboard
 
-Currently, two official plugins are available:
+> Real-time atmospheric intelligence interface for weather, air quality, and forecast visualization.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+🚀 Live Demo:  
+https://atmos-weather-dashboard-srisahithinagulavanchas-projects.vercel.app/
 
-## React Compiler
+📦 GitHub Repository:  
+https://github.com/SriSahithiNagulavancha/atmos-weather-dashboard
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## ⚡ Overview
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Atmos Weather Dashboard is a responsive frontend web application built using React that delivers real-time weather conditions, air quality insights, and forecast visualization through a clean and adaptive interface.
+
+The project focuses on:
+- responsive UI architecture
+- API integration
+- dynamic state rendering
+- dark/light theme consistency
+- modern user experience design
+
+---
+
+## ✨ Features
+
+- 🔎 Real-time city-based weather search
+- 🌫️ AQI (Air Quality Index) visualization
+- 📊 Multi-day weather forecast rendering
+- 🌙 Dark / Light mode support
+- 📱 Fully responsive mobile-first design
+- ⚡ Dynamic UI updates with smooth loading states
+- 🧠 Search history persistence using local storage
+
+---
+
+## 🧠 Tech Stack
+
+- React.js
+- Tailwind CSS
+- OpenWeather API
+- Framer Motion
+- React Hot Toast
+- Vercel Deployment
+
+---
+
+## 📸 UI Preview
+
+### 🌍 Dashboard Overview
+![Dashboard](./screenshots/dashboard.png)
+
+---
+
+### 🔎 Search Interaction
+![Search](./screenshots/search.png)
+
+---
+
+### 🌫️ AQI Visualization
+![AQI](./screenshots/aqi.png)
+
+---
+
+### 🌙 Dark Mode Experience
+![Dark Mode](./screenshots/darkmode.png)
+
+---
+
+### 📱 Mobile Responsive Design
+![Mobile](./screenshots/mobile.png)
+
+---
+
+## 🚀 Installation
+
+```bash
+git clone https://github.com/SriSahithiNagulavancha/atmos-weather-dashboard.git
+
+cd atmos-weather-dashboard
+
+npm install
+
+npm run dev
+
+
+🌱 Future Improvements
+📍 Geolocation weather detection
+📈 Hourly forecast charts
+🔔 Severe weather alerts
+🧠 Smart city suggestions
+🌎 Multi-language support
+
+
+
+👩‍💻 Author
+
+Built by Sahithi
+
+Frontend developer focused on responsive UI systems, API-driven applications, and modern user experience engineering.

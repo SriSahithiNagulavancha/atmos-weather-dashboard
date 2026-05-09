@@ -5,7 +5,16 @@ import SkeletonCard from "../components/SkeletonCard";
 import SkeletonForecast from "../components/SkeletonForecast";
 import { getWeather, getForecast, getAirQuality } from "../services/weatherApi";
 
-import { getWeatherBackground, getAQILabel } from "../utils/weatherUtils";
+import WeatherEffects from "../components/WeatherEffects";
+
+
+import {
+  getWeatherBackground,
+  isDayTime,
+  getAQILabel,
+  getAccentColor,
+  getTempMood,
+} from "../utils/weatherUtils";
 
 import useLocalStorage from "../hooks/useLocalStorage";
 
@@ -29,6 +38,8 @@ const Home = () => {
   const [airQuality, setAirQuality] = useState(null);
 
   const [darkMode, setDarkMode] = useState(false);
+
+  const isDay = weather ? isDayTime(weather) : true;
 
   const handleSearch = async (city) => {
     try {
@@ -111,21 +122,25 @@ const Home = () => {
                     
                     ${
                       weather
-                        ? getWeatherBackground(weather.weather[0].main)
+                        ? getWeatherBackground(weather.weather[0].main, isDay)
                         : "from-cyan-300 via-sky-400 to-blue-500"
                     }`
                 } flex justify-center items-center p-4`}
     >
       <div
         className="
-          absolute
-          inset-0
-          bg-white/10
+          absolute inset-0
+          bg-gradient-to-b from-white/20 via-white/5 to-black/20
           backdrop-blur-3xl
           pointer-events-none
           z-0
         "
       />
+
+            {/* 🌦️ NEW: Weather atmosphere layer */}
+      {weather && (
+        <WeatherEffects condition={weather.weather[0].main} />
+      )}
 
       <div className="relative z-10 w-full max-w-4xl px-2 sm:px-4">
         <div className="text-center mb-8">
